@@ -1,4 +1,4 @@
-# Quicksort Assignment
+# Assignment 5
 
 This folder contains Python implementations of deterministic and randomized Quicksort,
 along with a simple empirical benchmarking script.
